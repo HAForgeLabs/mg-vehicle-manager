@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MG Vehicle Manager",
+        "description": "Manager einrichten. Das Dashboard prüft MG SAIC und hilft bei fehlender Integration."
+      }
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet."
+    }
+  }
+}

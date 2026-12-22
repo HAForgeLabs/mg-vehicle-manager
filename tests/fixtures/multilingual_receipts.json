@@ -1,0 +1,59 @@
+{
+  "deu": {
+    "text": "Ladeübersicht\nLadebeginn: 07.08.2026 10:00\nLadeende: 07.08.2026 10:30\nLadedauer: 30 Minuten\nGeladene Energie: 20,50 kWh\nDurchschnittliche Ladeleistung: 41,00 kW\nMaximale Ladeleistung: 52,00 kW\nLadezustand zu Beginn: 25%\nLadezustand am Ende: 65%\nPreis pro kWh: 0,40 EUR\nZusatzgebühren: 1,20 EUR\nGesamtbetrag: 9,40 EUR\nBetreiber: Beispiel Laden\nStandort: Beispielstraße 12\nLadeart: Gleichstrom",
+    "expected": {
+      "start_ts": "2026-08-07T10:00",
+      "end_ts": "2026-08-07T10:30",
+      "wall_kwh": 20.5,
+      "currency": "EUR",
+      "paid_cost": 9.4,
+      "tariff": 0.4,
+      "fixed_fee": 1.2,
+      "receipt_duration_s": 1800,
+      "soc_start_pct": 25,
+      "soc_end_pct": 65,
+      "receipt_average_power_kw": 41,
+      "receipt_peak_power_kw": 52,
+      "charge_type": "DC",
+      "operator": "Beispiel Laden",
+      "location": "Beispielstraße 12"
+    }
+  },
+  "fra": {
+    "text": "Résumé de la session\nDébut de la recharge : 7 août 2026 à 10h00\nFin de la recharge : 7 août 2026 à 10h30\nDurée de la recharge : 30 minutes, 5 secondes\nÉnergie délivrée : 685 Wh\nPuissance moyenne : 1,37 kW\nPuissance maximale : 2 kW\n25% 35%\nÉtat de charge initial État de charge final\nTarif énergie : 0,40 EUR/kWh\nTotal HT : 0,25 EUR\nTVA : 0,05 EUR\nTotal TTC : 0,30 EUR\nLocalisation : Rue Exemple 3\nType de recharge : courant alternatif",
+    "expected": {
+      "start_ts": "2026-08-07T10:00",
+      "end_ts": "2026-08-07T10:30",
+      "wall_kwh": 0.685,
+      "currency": "EUR",
+      "paid_cost": 0.3,
+      "tariff": 0.4,
+      "receipt_duration_s": 1805,
+      "soc_start_pct": 25,
+      "soc_end_pct": 35,
+      "receipt_average_power_kw": 1.37,
+      "receipt_peak_power_kw": 2,
+      "charge_type": "AC",
+      "location": "Rue Exemple 3"
+    }
+  },
+  "spa": {
+    "text": "Resumen de la sesión\nHora de inicio: 07/08/2026 10:00\nHora de finalización: 07/08/2026 10:30\nDuración de la sesión: 30 minutos\nEnergía suministrada: 20,50 kWh\nPotencia media: 41 kW\nPotencia máxima: 52 kW\nSOC inicial: 25%\nSOC final: 65%\nPrecio por kWh: 0,40 EUR\nCargos adicionales: 1,20 EUR\nImporte total: 9,40 EUR\nUbicación: Calle Ejemplo 10\nTipo de recarga: corriente continua",
+    "expected": {
+      "start_ts": "2026-08-07T10:00",
+      "end_ts": "2026-08-07T10:30",
+      "wall_kwh": 20.5,
+      "currency": "EUR",
+      "paid_cost": 9.4,
+      "tariff": 0.4,
+      "fixed_fee": 1.2,
+      "receipt_duration_s": 1800,
+      "soc_start_pct": 25,
+      "soc_end_pct": 65,
+      "receipt_average_power_kw": 41,
+      "receipt_peak_power_kw": 52,
+      "charge_type": "DC",
+      "location": "Calle Ejemplo 10"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MG Vehicle Manager",
+        "description": "Configurează managerul. Dashboardul verifică MG SAIC și oferă instrucțiuni dacă lipsește."
+      }
+    },
+    "abort": {
+      "already_configured": "Deja configurat."
+    }
+  }
+}

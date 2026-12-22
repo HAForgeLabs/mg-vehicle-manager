@@ -1,0 +1,482 @@
+[
+  {
+    "key": "binary_sensor.bonnet_status",
+    "name": "Bonnet Status"
+  },
+  {
+    "key": "binary_sensor.boot_status",
+    "name": "Boot Status"
+  },
+  {
+    "key": "binary_sensor.charging_gun_state",
+    "name": "Charging Gun State"
+  },
+  {
+    "key": "binary_sensor.data_refresh",
+    "name": "Data Refresh"
+  },
+  {
+    "key": "binary_sensor.dipped_beam_status",
+    "name": "Dipped Beam Status"
+  },
+  {
+    "key": "binary_sensor.door_front_left",
+    "name": "Door Front Left"
+  },
+  {
+    "key": "binary_sensor.door_front_right",
+    "name": "Door Front Right"
+  },
+  {
+    "key": "binary_sensor.door_rear_left",
+    "name": "Door Rear Left"
+  },
+  {
+    "key": "binary_sensor.door_rear_right",
+    "name": "Door Rear Right"
+  },
+  {
+    "key": "binary_sensor.engine_status",
+    "name": "Engine Status"
+  },
+  {
+    "key": "binary_sensor.hvac_status",
+    "name": "HVAC Status"
+  },
+  {
+    "key": "binary_sensor.lock_status",
+    "name": "Lock Status"
+  },
+  {
+    "key": "binary_sensor.main_beam_status",
+    "name": "Main Beam Status"
+  },
+  {
+    "key": "binary_sensor.side_light_status",
+    "name": "Side Light Status"
+  },
+  {
+    "key": "binary_sensor.tyre_pressure_low",
+    "name": "Tyre Pressure Low"
+  },
+  {
+    "key": "binary_sensor.ventilation",
+    "name": "Ventilation"
+  },
+  {
+    "key": "binary_sensor.wheel_tyre_monitor_status",
+    "name": "Wheel Tyre Monitor Status"
+  },
+  {
+    "key": "binary_sensor.window_front_left",
+    "name": "Window Front Left"
+  },
+  {
+    "key": "binary_sensor.window_front_right",
+    "name": "Window Front Right"
+  },
+  {
+    "key": "binary_sensor.window_rear_left",
+    "name": "Window Rear Left"
+  },
+  {
+    "key": "binary_sensor.window_rear_right",
+    "name": "Window Rear Right"
+  },
+  {
+    "key": "button.close_windows",
+    "name": "Close Windows"
+  },
+  {
+    "key": "button.open_boot",
+    "name": "Open Boot"
+  },
+  {
+    "key": "button.open_windows",
+    "name": "Open Windows"
+  },
+  {
+    "key": "button.trigger_alarm",
+    "name": "Trigger Alarm"
+  },
+  {
+    "key": "button.update_vehicle_data",
+    "name": "Update Vehicle Data"
+  },
+  {
+    "key": "button.ventilate_windows",
+    "name": "Ventilate Windows"
+  },
+  {
+    "key": "climate.climate",
+    "name": "Climate"
+  },
+  {
+    "key": "datetime.holiday_mode_until",
+    "name": "Holiday Mode Until"
+  },
+  {
+    "key": "device_tracker.gps_location",
+    "name": "GPS Location"
+  },
+  {
+    "key": "event.command_errors",
+    "name": "Command Errors"
+  },
+  {
+    "key": "lock.lock",
+    "name": "Lock"
+  },
+  {
+    "key": "number.climate_target_temperature",
+    "name": "Climate Target Temperature"
+  },
+  {
+    "key": "number.target_soc",
+    "name": "Target SOC"
+  },
+  {
+    "key": "select.charging_current_limit",
+    "name": "Charging Current Limit"
+  },
+  {
+    "key": "select.climate_mode",
+    "name": "Climate Mode"
+  },
+  {
+    "key": "select.heated_seat_front_left_level",
+    "name": "Heated Seat Front Left Level"
+  },
+  {
+    "key": "select.heated_seat_front_right_level",
+    "name": "Heated Seat Front Right Level"
+  },
+  {
+    "key": "select.scheduled_charging_mode",
+    "name": "Scheduled Charging Mode"
+  },
+  {
+    "key": "sensor.added_electric_range",
+    "name": "Added Electric Range"
+  },
+  {
+    "key": "sensor.ancillary_battery_voltage",
+    "name": "Ancillary Battery Voltage"
+  },
+  {
+    "key": "sensor.battery_capacity_measured_over_time",
+    "name": "Battery Capacity (Measured Over Time)"
+  },
+  {
+    "key": "sensor.battery_energy",
+    "name": "Battery Energy"
+  },
+  {
+    "key": "sensor.battery_health_estimated",
+    "name": "Battery Health (Estimated)"
+  },
+  {
+    "key": "sensor.battery_heating_status",
+    "name": "Battery Heating Status"
+  },
+  {
+    "key": "sensor.brand",
+    "name": "Brand"
+  },
+  {
+    "key": "sensor.charge_session_duration",
+    "name": "Charge Session Duration"
+  },
+  {
+    "key": "sensor.charging_completion_time",
+    "name": "Charging Completion Time"
+  },
+  {
+    "key": "sensor.charging_current",
+    "name": "Charging Current"
+  },
+  {
+    "key": "sensor.charging_current_limit",
+    "name": "Charging Current Limit"
+  },
+  {
+    "key": "sensor.charging_data_freshness",
+    "name": "Charging Data Freshness"
+  },
+  {
+    "key": "sensor.charging_data_last_updated",
+    "name": "Charging Data Last Updated"
+  },
+  {
+    "key": "sensor.charging_duration",
+    "name": "Charging Duration"
+  },
+  {
+    "key": "sensor.charging_power",
+    "name": "Charging Power"
+  },
+  {
+    "key": "sensor.charging_status",
+    "name": "Charging Status"
+  },
+  {
+    "key": "sensor.charging_voltage",
+    "name": "Charging Voltage"
+  },
+  {
+    "key": "sensor.climate_mode",
+    "name": "Climate Mode"
+  },
+  {
+    "key": "sensor.data_freshness",
+    "name": "Data Freshness"
+  },
+  {
+    "key": "sensor.efficiency_since_charge_soc",
+    "name": "Efficiency Since Charge (SOC)"
+  },
+  {
+    "key": "sensor.efficiency_since_last_charge_driving_and_parked",
+    "name": "Efficiency Since Last Charge (Driving and Parked)"
+  },
+  {
+    "key": "sensor.efficiency_since_last_charge_driving_only",
+    "name": "Efficiency Since Last Charge (Driving Only)"
+  },
+  {
+    "key": "sensor.electric_range",
+    "name": "Electric Range"
+  },
+  {
+    "key": "sensor.estimated_range_after_charging",
+    "name": "Estimated Range After Charging"
+  },
+  {
+    "key": "sensor.exterior_temperature",
+    "name": "Exterior Temperature"
+  },
+  {
+    "key": "sensor.front_left_heated_seat_level",
+    "name": "Front Left Heated Seat Level"
+  },
+  {
+    "key": "sensor.front_right_heated_seat_level",
+    "name": "Front Right Heated Seat Level"
+  },
+  {
+    "key": "sensor.instant_power",
+    "name": "Instant Power"
+  },
+  {
+    "key": "sensor.interior_temperature",
+    "name": "Interior Temperature"
+  },
+  {
+    "key": "sensor.journey_distance",
+    "name": "Journey Distance"
+  },
+  {
+    "key": "sensor.last_charge_duration",
+    "name": "Last Charge Duration"
+  },
+  {
+    "key": "sensor.last_charge_energy",
+    "name": "Last Charge Energy"
+  },
+  {
+    "key": "sensor.last_charge_range_added",
+    "name": "Last Charge Range Added"
+  },
+  {
+    "key": "sensor.last_charging_stopped_push",
+    "name": "Last Charging Stopped Push"
+  },
+  {
+    "key": "sensor.last_key_seen",
+    "name": "Last Key Seen"
+  },
+  {
+    "key": "sensor.last_powered_off",
+    "name": "Last Powered Off"
+  },
+  {
+    "key": "sensor.last_powered_on",
+    "name": "Last Powered On"
+  },
+  {
+    "key": "sensor.last_push_received",
+    "name": "Last Push Received"
+  },
+  {
+    "key": "sensor.last_start_push",
+    "name": "Last Start Push"
+  },
+  {
+    "key": "sensor.last_trip_distance",
+    "name": "Last Trip Distance"
+  },
+  {
+    "key": "sensor.last_trip_efficiency",
+    "name": "Last Trip Efficiency"
+  },
+  {
+    "key": "sensor.last_update_time",
+    "name": "Last Update Time"
+  },
+  {
+    "key": "sensor.last_vehicle_activity",
+    "name": "Last Vehicle Activity"
+  },
+  {
+    "key": "sensor.mileage",
+    "name": "Mileage"
+  },
+  {
+    "key": "sensor.mileage_since_last_charge",
+    "name": "Mileage Since Last Charge"
+  },
+  {
+    "key": "sensor.model",
+    "name": "Model"
+  },
+  {
+    "key": "sensor.model_year",
+    "name": "Model Year"
+  },
+  {
+    "key": "sensor.next_update_time",
+    "name": "Next Update Time"
+  },
+  {
+    "key": "sensor.parked_energy_since_last_charge",
+    "name": "Parked Energy Since Last Charge"
+  },
+  {
+    "key": "sensor.power_mode",
+    "name": "Power Mode"
+  },
+  {
+    "key": "sensor.power_usage_since_last_charge",
+    "name": "Power Usage Since Last Charge"
+  },
+  {
+    "key": "sensor.push_status",
+    "name": "Push Status"
+  },
+  {
+    "key": "sensor.reachability",
+    "name": "Reachability"
+  },
+  {
+    "key": "sensor.remaining_charging_time",
+    "name": "Remaining Charging Time"
+  },
+  {
+    "key": "sensor.speed",
+    "name": "Speed"
+  },
+  {
+    "key": "sensor.state_of_charge",
+    "name": "State of Charge"
+  },
+  {
+    "key": "sensor.steering_wheel_heat",
+    "name": "Steering Wheel Heat"
+  },
+  {
+    "key": "sensor.target_soc",
+    "name": "Target SOC"
+  },
+  {
+    "key": "sensor.total_battery_capacity",
+    "name": "Total Battery Capacity"
+  },
+  {
+    "key": "sensor.tyre_pressure_front_left",
+    "name": "Tyre Pressure Front Left"
+  },
+  {
+    "key": "sensor.tyre_pressure_front_right",
+    "name": "Tyre Pressure Front Right"
+  },
+  {
+    "key": "sensor.tyre_pressure_rear_left",
+    "name": "Tyre Pressure Rear Left"
+  },
+  {
+    "key": "sensor.tyre_pressure_rear_right",
+    "name": "Tyre Pressure Rear Right"
+  },
+  {
+    "key": "sensor.v2l_discharge_remaining_time",
+    "name": "V2L Discharge Remaining Time"
+  },
+  {
+    "key": "sensor.v2l_range_at_discharge_limit",
+    "name": "V2L Range At Discharge Limit"
+  },
+  {
+    "key": "sensor.vin",
+    "name": "VIN"
+  },
+  {
+    "key": "switch.air_conditioning",
+    "name": "Air Conditioning"
+  },
+  {
+    "key": "switch.battery_heating",
+    "name": "Battery Heating"
+  },
+  {
+    "key": "switch.battery_heating_schedule",
+    "name": "Battery Heating Schedule"
+  },
+  {
+    "key": "switch.charging",
+    "name": "Charging"
+  },
+  {
+    "key": "switch.charging_port_lock",
+    "name": "Charging Port Lock"
+  },
+  {
+    "key": "switch.front_defrost",
+    "name": "Front Defrost"
+  },
+  {
+    "key": "switch.heated_seat_front_left",
+    "name": "Heated Seat Front Left"
+  },
+  {
+    "key": "switch.heated_seat_front_right",
+    "name": "Heated Seat Front Right"
+  },
+  {
+    "key": "switch.heated_steering_wheel",
+    "name": "Heated Steering Wheel"
+  },
+  {
+    "key": "switch.holiday_mode",
+    "name": "Holiday Mode"
+  },
+  {
+    "key": "switch.holiday_mode_fully_quiet",
+    "name": "Holiday Mode Fully Quiet"
+  },
+  {
+    "key": "switch.rear_window_defrost",
+    "name": "Rear Window Defrost"
+  },
+  {
+    "key": "time.battery_heating_schedule_time",
+    "name": "Battery Heating Schedule Time"
+  },
+  {
+    "key": "time.scheduled_charging_end",
+    "name": "Scheduled Charging End"
+  },
+  {
+    "key": "time.scheduled_charging_start",
+    "name": "Scheduled Charging Start"
+  }
+]

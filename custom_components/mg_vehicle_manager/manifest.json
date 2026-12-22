@@ -1,0 +1,22 @@
+{
+  "domain": "mg_vehicle_manager",
+  "name": "MG Vehicle Manager",
+  "after_dependencies": [
+    "mg_saic"
+  ],
+  "codeowners": [
+    "@HAForgeLabs"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "frontend",
+    "panel_custom",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/HAForgeLabs/mg-vehicle-manager",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/HAForgeLabs/mg-vehicle-manager/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
