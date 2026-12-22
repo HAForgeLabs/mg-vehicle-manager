@@ -5,6 +5,7 @@
     "mg_saic",
     "recorder"
   ],
+  "categories": ["vehicles_transport.cars_evs"],
   "codeowners": [
     "@HAForgeLabs"
   ],
