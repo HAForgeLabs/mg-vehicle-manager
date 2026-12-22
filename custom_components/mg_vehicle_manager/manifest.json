@@ -2,7 +2,8 @@
   "domain": "mg_vehicle_manager",
   "name": "MG Vehicle Manager",
   "after_dependencies": [
-    "mg_saic"
+    "mg_saic",
+    "recorder"
   ],
   "codeowners": [
     "@HAForgeLabs"

@@ -7,6 +7,7 @@ from pathlib import Path
 import voluptuous as vol
 from homeassistant.components import websocket_api, panel_custom, frontend
 from homeassistant.components.http import StaticPathConfig
+from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import entity_registry as er, device_registry as dr
 from homeassistant.helpers.event import async_track_time_interval
 from homeassistant.helpers.storage import Store
@@ -25,6 +26,7 @@ from homeassistant.exceptions import HomeAssistantError
 from homeassistant.core import callback
 
 DOMAIN = "mg_vehicle_manager"
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 _LOGGER = logging.getLogger(__name__)
 URL = "/mg_vehicle_manager_static"
 PANEL = "mg-vehicle-manager"
