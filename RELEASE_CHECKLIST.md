@@ -28,10 +28,17 @@ This archive is a public-release candidate, not an already published repository.
   Resolve any failures before marking as publicly ready.
 - [ ] Make repository public when approved; enable Issues and create
   release tag 1.0.0, matching the manifest, with notes below.
-- [ ] Test installation and upgrade through HACS custom repository.
-- [ ] Consider submitting to the HACS default catalogue separately; consult
-  https://www.hacs.xyz/docs/publish/include/ and meet current requirements.
-  Do not advertise default catalogue availability until accepted.
+- [ ] Test a complete fresh installation and upgrade through Home Assistant
+  Marketplace (Add from link), including restart and initial configuration.
+- [ ] Submit to the shared Marketplace/HACS default catalog separately; see
+  https://contributors.home-assistant.io/marketplace/guides/catalog/.
+  Verify repository description, topics, enabled Issues, brand icon,
+  manifest, passing HACS validation (no ignored checks), passing hassfest
+  and a full release published after validation. Fork hacs/default from a
+  personal maintainer account, create a branch from master, add
+  HAForgeLabs/mg-vehicle-manager in sorted order to the integration JSON list,
+  and open a PR with the completed template and actual release/workflow URLs.
+  Do not advertise default catalog availability until accepted.
 
 ## GitHub release notes
 

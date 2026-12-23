@@ -34,25 +34,45 @@ No second MG login or Energy Manager installation is required.
 - The Companion app notification service is optional, as are GPS and home
   charging energy sensors. Energy Manager is not required.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
-### HACS — custom repository
+### Home Assistant Marketplace (recommended)
 
-Once the [GitHub repository](https://github.com/HAForgeLabs/mg-vehicle-manager) is public, open HACS → menu → Custom
-repositories, enter `https://github.com/HAForgeLabs/mg-vehicle-manager` and select **Integration**. Install
-MG Vehicle Manager, restart Home Assistant, then add the integration under
-Settings → Devices & services → Add integration. Open its sidebar panel.
+Marketplace is built into Home Assistant 2026.11 and newer. MG Vehicle
+Manager requires Home Assistant 2026.12.0 or newer; HACS is not required.
 
-Default HACS catalogue inclusion is a separate process and is not yet claimed.
+[![Open MG Vehicle Manager in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=HAForgeLabs&repository=mg-vehicle-manager&category=integration)
 
-### Manual installation
+1. Back up Home Assistant and make sure MG SAIC is configured.
+2. In your own Home Assistant, open **Settings → Marketplace** and select
+   **Add from link**.
+3. Enter `https://github.com/HAForgeLabs/mg-vehicle-manager` and select Add.
+   If prompted, connect your GitHub account using the code shown by Home
+   Assistant; select **Integration** if the repository type is not detected.
+4. Open **MG Vehicle Manager**, select Install and restart Home Assistant.
+
+The installation button above opens your own Home Assistant instance. If
+My Home Assistant asks for an address, enter your Home Assistant URL, not
+the GitHub repository URL. Alternatively, use the manual Marketplace steps
+above. The integration can be added from its link before it is included in
+the default Marketplace catalog.
+
+### Manual installation (alternative)
 
 1. Back up Home Assistant.
-2. Extract the archive and copy `custom_components/mg_vehicle_manager` into
-   `/config/custom_components/`.
-3. Restart Home Assistant, add **MG Vehicle Manager** under Settings →
-   Devices & services → Add integration, then open its sidebar panel.
-4. Follow guided setup, review discovered entities and select the vehicle.
+2. Extract the release archive and copy `custom_components/mg_vehicle_manager`
+   into `/config/custom_components/`.
+3. Restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
+
+## Configuration
+
+1. After installation and restart, go to **Settings → Devices & services →
+   Add integration** and select **MG Vehicle Manager** if it is not already
+   configured.
+2. Follow guided setup, review discovered entities and select the vehicle.
+3. Open the MG Vehicle Manager sidebar panel as an administrator.
 
 If MG SAIC is missing, install and configure it separately, restart HA and
 use the manager's dependency check again. Do not overwrite MG SAIC's folder.
@@ -66,7 +86,9 @@ type: custom:mg-vehicle-card
 
 ### Upgrade from 0.1.x
 
-Back up first. Replace only the previous `custom_components/mg_vehicle_manager`
+Back up first. If installed through Marketplace, use the update offered by
+Home Assistant and restart when prompted. Keep the existing integration entry.
+For a manual upgrade, replace only the previous `custom_components/mg_vehicle_manager`
 code directory (including removal of obsolete bundled artwork); keep HA
 configuration entries and all `.storage/mg_vehicle_manager*` files.
 Restart HA. For a manually registered dashboard resource, update its version
@@ -140,7 +162,7 @@ you are permitted to use.
 
 ## Support and compatibility
 
-Report reproducible issues through [GitHub Issues](https://github.com/HAForgeLabs/mg-vehicle-manager/issues) once the repository is public. Include HA, MG SAIC and Manager versions, vehicle model, steps and
+Report reproducible issues through [GitHub Issues](https://github.com/HAForgeLabs/mg-vehicle-manager/issues). Include HA, MG SAIC and Manager versions, vehicle model, steps and
 redacted diagnostic information; do not include VIN or raw coordinates.
 Automated offline tests cover the existing features, but real vehicle behaviour
 and availability depend on MG SAIC, the remote service and model capabilities.

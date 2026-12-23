@@ -12,17 +12,49 @@ Deklarierte Mindestversion: Home Assistant 2026.12.0. Referenz für die
 Entwicklung: MG SAIC 2.0.0 und MG4 Urban. Je nach Fahrzeugmodell stehen
 unterschiedliche Funktionen zur Verfügung.
 
-Nach der Veröffentlichung: In HACS `https://github.com/HAForgeLabs/mg-vehicle-manager` als
-benutzerdefiniertes Repository vom Typ Integration hinzufügen. Integration
-installieren und Home Assistant neu starten. Die Aufnahme in den
-HACS-Standardkatalog ist ein gesonderter Schritt.
+<!-- ha-marketplace:exclude-start -->
+### Installation über den Marketplace (empfohlen)
 
-Manuell: Backup erstellen, den Ordner `custom_components/mg_vehicle_manager`
-nach `/config/custom_components/` kopieren, neu starten und unter
-Einstellungen → Geräte & Dienste → Integration hinzufügen → MG Vehicle
-Manager auswählen. Das Seitenleisten-Panel ist für Administratoren verfügbar.
+Der Marketplace ist ab Home Assistant 2026.11 integriert. MG Vehicle Manager
+benötigt mindestens Home Assistant 2026.12.0; HACS ist nicht erforderlich.
 
-Beim Update nur den Code-Ordner ersetzen, vorhandene Konfiguration und
+[![MG Vehicle Manager im Home Assistant Marketplace öffnen](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=HAForgeLabs&repository=mg-vehicle-manager&category=integration)
+
+1. Ein Backup erstellen und sicherstellen, dass MG SAIC konfiguriert ist.
+2. In der eigenen Home-Assistant-Instanz **Einstellungen → Marketplace**
+   öffnen und **Über Link hinzufügen** wählen.
+3. `https://github.com/HAForgeLabs/mg-vehicle-manager` eingeben und hinzufügen.
+   Falls erforderlich, das GitHub-Konto mit dem von Home Assistant
+   angezeigten Code verbinden und bei Bedarf den Typ **Integration** wählen.
+4. **MG Vehicle Manager** öffnen, installieren und Home Assistant neu
+   starten.
+
+Die Schaltfläche oben öffnet die eigene Home-Assistant-Instanz. Falls My
+Home Assistant nach einer Adresse fragt, die URL der eigenen Instanz
+eingeben, nicht die GitHub-URL. Alternativ den Marketplace wie oben
+beschrieben direkt öffnen. Das Repository lässt sich bereits vor der
+Aufnahme in den Marketplace-Standardkatalog per Link hinzufügen.
+
+### Manuelle Installation (Alternative)
+
+Ein Backup erstellen, den Ordner `custom_components/mg_vehicle_manager`
+aus dem Release-Archiv nach `/config/custom_components/` kopieren und
+Home Assistant neu starten.
+<!-- ha-marketplace:exclude-end -->
+
+### Einrichtung
+
+Nach der Installation und dem Neustart unter **Einstellungen → Geräte &
+Dienste → Integration hinzufügen → MG Vehicle Manager** die Integration
+hinzufügen, falls sie noch nicht eingerichtet ist. Dem Einrichtungsdialog
+folgen, erkannte Entitäten prüfen und das Fahrzeug auswählen. Das
+Seitenleisten-Panel ist für Administratoren verfügbar. Falls MG SAIC fehlt,
+diese Integration separat installieren und konfigurieren; ihren Ordner
+nicht überschreiben.
+
+Vor dem Update ein Backup erstellen. Bei einer Marketplace-Installation das
+in Home Assistant angebotene Update verwenden und bei Aufforderung neu starten.
+Bei einem manuellen Update nur den Code-Ordner ersetzen, vorhandene Konfiguration und
 `.storage/mg_vehicle_manager*` behalten. Bei einer manuell angelegten
 Dashboard-Ressource den JavaScript-Modulpfad auf
 `/mg_vehicle_manager_static/mg-vehicle-card.js?v=1.0.0` aktualisieren.

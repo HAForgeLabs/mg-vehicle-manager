@@ -11,16 +11,47 @@ nevoie de un cont MG suplimentar sau de Energy Manager.
 Versiunea minimă declarată: HA 2026.12.0. Referință de dezvoltare: MG SAIC
 2.0.0, MG4 Urban. Pentru alte modele pot exista funcții indisponibile.
 
-După publicare, adaugă `https://github.com/HAForgeLabs/mg-vehicle-manager` în HACS → meniul cu trei puncte
-→ Repository-uri personalizate → Integrare. Instalează și repornește HA.
-Listarea în catalogul implicit HACS necesită validare separată.
+<!-- ha-marketplace:exclude-start -->
+### Instalare prin Marketplace (recomandat)
 
-Manual: fă backup HA, copiază directorul `custom_components/mg_vehicle_manager`
-în `/config/custom_components/`, repornește, apoi Setări → Dispozitive și
-servicii → Adaugă integrare → MG Vehicle Manager. Panoul apare în bara laterală
-pentru administratori. Completează configurarea ghidată.
+Marketplace este inclus în Home Assistant începând cu versiunea 2026.11.
+MG Vehicle Manager necesită minimum 2026.12.0; nu trebuie instalat HACS.
 
-La actualizare, înlocuiește doar directorul de cod, fără a șterge integrarea,
+[![Deschide MG Vehicle Manager în Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=HAForgeLabs&repository=mg-vehicle-manager&category=integration)
+
+1. Fă un backup Home Assistant și asigură-te că MG SAIC este configurat.
+2. În propria instanță Home Assistant, deschide **Setări → Marketplace →
+   Adaugă prin link**.
+3. Introdu `https://github.com/HAForgeLabs/mg-vehicle-manager` și apasă Adaugă.
+   Dacă ți se cere, conectează contul GitHub folosind codul afișat de Home
+   Assistant. Alege tipul **Integrare** dacă nu este detectat automat.
+4. Deschide **MG Vehicle Manager**, apasă Instalează și repornește Home
+   Assistant.
+
+Butonul de mai sus deschide propria ta instanță Home Assistant. Dacă My
+Home Assistant solicită o adresă, introdu URL-ul instanței tale, nu adresa
+GitHub. Alternativ, urmează pașii de mai sus direct din Marketplace.
+Integrarea poate fi adăugată prin link înainte de includerea în catalogul
+implicit Marketplace.
+
+### Instalare manuală (alternativă)
+
+Fă backup HA, copiază directorul `custom_components/mg_vehicle_manager`
+din arhiva versiunii în `/config/custom_components/` și repornește HA.
+<!-- ha-marketplace:exclude-end -->
+
+### Configurare inițială
+
+După instalare și repornire, dacă integrarea nu este deja configurată,
+mergi la **Setări → Dispozitive și servicii → Adaugă integrare →
+MG Vehicle Manager**. Completează configurarea ghidată, verifică
+entitățile detectate și selectează mașina. Panoul apare în bara laterală
+pentru administratori. Dacă MG SAIC lipsește, instalează-l și configurează-l
+separat; nu suprascrie directorul său.
+
+La actualizare, fă backup și folosește actualizarea oferită de Home Assistant
+dacă ai instalat integrarea prin Marketplace; repornește când ți se cere.
+Pentru actualizare manuală, înlocuiește doar directorul de cod, fără a șterge integrarea,
 configurarea sau fișierele `.storage/mg_vehicle_manager*`. Dacă ai adăugat
 manual cardul Lovelace, actualizează resursa JavaScript Module la
 `/mg_vehicle_manager_static/mg-vehicle-card.js?v=1.0.0` și reîncarcă pagina.
